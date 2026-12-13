@@ -1,0 +1,102 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Digital products and licensing · Distinctly Yours theme documentation</title><style>
+:root{--ink:#2b2522;--muted:#6b625c;--paper:#faf7f2;--line:#e4ddd3;--accent:#7a5c3e}
+*{box-sizing:border-box}body{margin:0;font:16px/1.65 system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--ink);background:var(--paper)}
+a{color:var(--accent)}a:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.skip{position:absolute;left:-999px}.skip:focus{left:1rem;top:1rem;background:#fff;padding:.5rem 1rem;z-index:9}
+header{border-bottom:1px solid var(--line);padding:1.25rem 1.5rem;display:flex;gap:1rem;align-items:baseline;flex-wrap:wrap}
+header .brand{font:600 1.35rem/1 Georgia,serif;letter-spacing:.02em;text-decoration:none;color:var(--ink)}header span{color:var(--muted);font-size:.9rem}
+.wrap{display:grid;grid-template-columns:16rem minmax(0,46rem);gap:3rem;max-width:68rem;margin:0 auto;padding:2rem 1.5rem 4rem}
+nav ol{list-style:none;margin:0;padding:0;position:sticky;top:1.5rem}nav li{margin:.15rem 0}
+nav a{display:block;padding:.35rem .6rem;border-radius:6px;text-decoration:none;color:var(--ink)}nav a[aria-current=page]{background:#efe7dc;font-weight:600}
+main h1{font:500 2.2rem/1.15 Georgia,serif;margin:.2rem 0 1rem}main h2{font:600 1.3rem/1.3 Georgia,serif;margin:2.2rem 0 .6rem}main h3{margin:1.6rem 0 .4rem}
+table{border-collapse:collapse;width:100%;margin:1rem 0;font-size:.94rem;display:block;overflow-x:auto}th,td{border:1px solid var(--line);padding:.5rem .65rem;text-align:left;vertical-align:top}th{background:#f1ebe2}
+code{background:#f1ebe2;padding:.1em .35em;border-radius:4px;font-size:.9em}hr{border:0;border-top:1px solid var(--line);margin:2rem 0}
+.pager{display:flex;justify-content:space-between;gap:1rem;margin-top:3rem;border-top:1px solid var(--line);padding-top:1rem}
+footer{border-top:1px solid var(--line);padding:1.5rem;text-align:center;color:var(--muted);font-size:.9rem}
+@media (max-width:760px){.wrap{grid-template-columns:1fr;gap:1.5rem}nav ol{position:static;display:flex;flex-wrap:wrap;gap:.25rem}}
+</style></head><body>
+<a class="skip" href="#main">Skip to content</a>
+<header><a class="brand" href="index.html">Distinctly Yours</a><span>Shopify theme documentation</span></header>
+<div class="wrap"><nav aria-label="Documentation"><ol><li><a href="installation-and-setup.html">Installation and setup</a></li><li><a href="personalization.html">Personalization</a></li><li><a href="digital-products-and-licensing.html" aria-current="page">Digital products and licensing</a></li><li><a href="gift-wrapping.html">Gift wrapping</a></li><li><a href="quotes-and-estimates.html">Quotes and estimates</a></li><li><a href="order-emails.html">Order emails</a></li><li><a href="store-design-and-sections.html">Store design, sections and selling tools</a></li><li><a href="faq-troubleshooting-support.html">FAQ, troubleshooting and support</a></li></ol></nav><main id="main"><h1>3. Digital products and licensing</h1>
+<p>Distinctly Yours presents digital products: fonts, templates, printables, graphics, software and courses. <strong>The theme doesn't store or deliver files.</strong> Use Shopify's free <strong>Digital Downloads</strong> app or another delivery app. Shopify then sends the files after payment.</p>
+<h2>Set up a digital product</h2>
+<ol>
+<li><strong>Create the product.</strong> Under <strong>Shipping</strong>, turn off <strong>This is a physical product</strong>. Customers then skip shipping at checkout.</li>
+<li><strong>Attach the files</strong> in your delivery app.</li>
+<li><strong>Tag the product <code>digital</code>.</strong> The digital blocks below are set to show only on products with this tag. You can change the tag in each block.</li>
+<li><strong>Optional: add a badge.</strong> Add the tag <code>badge:Instant download</code> to show that badge on product cards. The prefix is set in <strong>Theme settings → Badges</strong>.</li>
+</ol>
+<h2>Digital blocks for the product page</h2>
+<p>Add these blocks to your product template, or to an alternate template used only for digital products.</p>
+<table>
+<thead>
+<tr>
+<th>Block</th>
+<th>Use it for</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Fulfillment message</strong></td>
+<td>Set <strong>Message type</strong> to <strong>Instant download</strong>, so customers know files arrive straight after checkout. Its preset is called "Instant download message".</td>
+</tr>
+<tr>
+<td><strong>Value chips</strong></td>
+<td>Short facts, such as file formats (PNG, SVG, PDF) and "Works with" (Canva, Procreate, Cricut)</td>
+</tr>
+<tr>
+<td><strong>What's included</strong></td>
+<td>One item per line. Add a detail after " - ", for example <code>Font files - OTF and TTF</code>.</td>
+</tr>
+<tr>
+<td><strong>Preview gallery</strong></td>
+<td>Pages or previews: either the product images after the first, or a metafield holding a list of files, such as <code>custom.preview_images</code></td>
+</tr>
+<tr>
+<td><strong>Specifications</strong></td>
+<td>Up to eight label and value pairs, such as Format, Size, Pages or Compatibility</td>
+</tr>
+<tr>
+<td><strong>Comparison table</strong></td>
+<td>Compares licences or editions. Use <code>Yes</code> and <code>No</code> for check marks.</td>
+</tr>
+<tr>
+<td><strong>Product tabs</strong></td>
+<td>Long information, such as setup steps, licence summary or FAQ</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Show product-specific values:</strong> most text settings have <strong>Insert dynamic source</strong>, which connects them to product metafields.</p>
+<p><strong>Show a value on product cards:</strong> under <strong>Theme settings → Product cards → Metafield to show on cards</strong>, enter a metafield such as <code>custom.file_formats</code>. You can add a short label before it.</p>
+<h2>Digital download message in the cart</h2>
+<p>To remind customers that an item is delivered digitally, set it up under <strong>Theme settings → Cart → Digital download message</strong>:</p>
+<ol>
+<li><strong>Product tag:</strong> enter a tag, for example <code>digital-download</code>, and add that tag to your digital products. Leave it blank to turn the message off.</li>
+<li><strong>Message:</strong> describe how you deliver the files, for example "Download link sent by email after checkout". Leave it blank to show "Digital download".</li>
+</ol>
+<p>The message appears on cart lines only for products with that tag. The theme never decides that a product is digital on its own, for example from its shipping settings.</p>
+<h2>Licensing</h2>
+<p>Licences are your own terms. The theme gives you places to present them clearly but doesn't create or enforce them.</p>
+<ol>
+<li><strong>Sell each licence as a variant.</strong> Create an option, for example <strong>Licence</strong> with Personal, Commercial and Extended values, and price each variant. Set the Variant picker block to <strong>Buttons</strong>, so the choices sit side by side.</li>
+<li><strong>Compare the licences.</strong> A Comparison table block shows what each licence allows. The default rows are an example only. Write your own terms; they are not legal advice.</li>
+<li><strong>Publish the full terms</strong> on a page, for example /pages/licence. Link to it from a Product tabs block or the product description.</li>
+<li><strong>Deliver the licence</strong> with the files, for example as a PDF in the download, so the buyer keeps a copy.</li>
+</ol>
+<p><strong>Notes:</strong></p>
+<ul>
+<li><strong>Quick add:</strong> products with several licence variants show <strong>Choose options</strong> instead of quick add, so customers always pick a licence on the product page.</li>
+<li><strong>Price:</strong> personalization never changes the price, so licences must be variants, not personalization fields.</li>
+</ul>
+<h2>Digital product demo section</h2>
+<p>The <strong>Digital product demo</strong> section shows a video next to:</p>
+<ul>
+<li>What's included</li>
+<li>File formats</li>
+<li>numbered Step blocks</li>
+</ul>
+<p>It can also carry an optional product button. Use it on your home page or on a landing page to show how a template or app works.</p>
+<h2>Mixed carts</h2>
+<p>Physical and digital products can be bought together. Shopify charges shipping only for the physical items.</p><div class="pager"><a href="personalization.html">← Personalization</a><a href="gift-wrapping.html">Gift wrapping →</a></div></main></div>
+<footer>Distinctly Yours by Kimmies Colour Studio · <a href="support.html">Contact support</a></footer></body></html>

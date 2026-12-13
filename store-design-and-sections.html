@@ -1,0 +1,195 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Store design, sections and selling tools · Distinctly Yours theme documentation</title><style>
+:root{--ink:#2b2522;--muted:#6b625c;--paper:#faf7f2;--line:#e4ddd3;--accent:#7a5c3e}
+*{box-sizing:border-box}body{margin:0;font:16px/1.65 system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--ink);background:var(--paper)}
+a{color:var(--accent)}a:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.skip{position:absolute;left:-999px}.skip:focus{left:1rem;top:1rem;background:#fff;padding:.5rem 1rem;z-index:9}
+header{border-bottom:1px solid var(--line);padding:1.25rem 1.5rem;display:flex;gap:1rem;align-items:baseline;flex-wrap:wrap}
+header .brand{font:600 1.35rem/1 Georgia,serif;letter-spacing:.02em;text-decoration:none;color:var(--ink)}header span{color:var(--muted);font-size:.9rem}
+.wrap{display:grid;grid-template-columns:16rem minmax(0,46rem);gap:3rem;max-width:68rem;margin:0 auto;padding:2rem 1.5rem 4rem}
+nav ol{list-style:none;margin:0;padding:0;position:sticky;top:1.5rem}nav li{margin:.15rem 0}
+nav a{display:block;padding:.35rem .6rem;border-radius:6px;text-decoration:none;color:var(--ink)}nav a[aria-current=page]{background:#efe7dc;font-weight:600}
+main h1{font:500 2.2rem/1.15 Georgia,serif;margin:.2rem 0 1rem}main h2{font:600 1.3rem/1.3 Georgia,serif;margin:2.2rem 0 .6rem}main h3{margin:1.6rem 0 .4rem}
+table{border-collapse:collapse;width:100%;margin:1rem 0;font-size:.94rem;display:block;overflow-x:auto}th,td{border:1px solid var(--line);padding:.5rem .65rem;text-align:left;vertical-align:top}th{background:#f1ebe2}
+code{background:#f1ebe2;padding:.1em .35em;border-radius:4px;font-size:.9em}hr{border:0;border-top:1px solid var(--line);margin:2rem 0}
+.pager{display:flex;justify-content:space-between;gap:1rem;margin-top:3rem;border-top:1px solid var(--line);padding-top:1rem}
+footer{border-top:1px solid var(--line);padding:1.5rem;text-align:center;color:var(--muted);font-size:.9rem}
+@media (max-width:760px){.wrap{grid-template-columns:1fr;gap:1.5rem}nav ol{position:static;display:flex;flex-wrap:wrap;gap:.25rem}}
+</style></head><body>
+<a class="skip" href="#main">Skip to content</a>
+<header><a class="brand" href="index.html">Distinctly Yours</a><span>Shopify theme documentation</span></header>
+<div class="wrap"><nav aria-label="Documentation"><ol><li><a href="installation-and-setup.html">Installation and setup</a></li><li><a href="personalization.html">Personalization</a></li><li><a href="digital-products-and-licensing.html">Digital products and licensing</a></li><li><a href="gift-wrapping.html">Gift wrapping</a></li><li><a href="quotes-and-estimates.html">Quotes and estimates</a></li><li><a href="order-emails.html">Order emails</a></li><li><a href="store-design-and-sections.html" aria-current="page">Store design, sections and selling tools</a></li><li><a href="faq-troubleshooting-support.html">FAQ, troubleshooting and support</a></li></ol></nav><main id="main"><h1>7. Store design, sections and selling tools</h1>
+<h2>Colors and typography</h2>
+<ul>
+<li><strong>Color schemes:</strong> each scheme has a <strong>Decorative lines</strong> color, used for the arches, rules and ornaments on the contact, 404, blog, search and collection pages. Sections that offer <strong>Rule color</strong> use the scheme's color when that setting is left empty.</li>
+<li><strong>Heading capitalization:</strong> choose <strong>As typed</strong> or <strong>Uppercase</strong> in Typography. Page titles across the store follow it. With uppercase headings, the largest display titles are scaled down automatically so whole words fit, and on phones large headings are capped so they never run wider than the screen.</li>
+</ul>
+<h2>Header and announcement bar</h2>
+<ul>
+<li><strong>Announcement bar</strong></li>
+<li>Add message blocks, each with optional text and a link.</li>
+<li>With several messages, customers get previous and next buttons.</li>
+<li><strong>Rotate messages automatically</strong> is optional. It includes a pause button and never runs for customers who prefer reduced motion.</li>
+<li><strong>Header</strong></li>
+<li>Use a logo image, or a wordmark with an optional tagline.</li>
+<li>Choose a layout: logo left with the menu beside it, logo left with the menu below, or logo centered with the menu below.</li>
+<li>Set <strong>Menu style</strong> to Dropdown or Mega menu. A <strong>Mega menu feature</strong> block adds an image card to one panel: type the top-level menu item's title exactly, for example "Gifts".</li>
+<li>Search shows as a field or as an icon that opens a search panel.</li>
+<li>The header can stay visible while scrolling.</li>
+<li><strong>Country/region and language selectors</strong> appear when your store sells in several markets or languages. Each can be turned off.</li>
+</ul>
+<h2>Home page and content sections</h2>
+<table>
+<thead>
+<tr>
+<th>Section</th>
+<th>Use it for</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Hero</td>
+<td>Overlay, split or banner layouts, with a mobile image and background video options</td>
+</tr>
+<tr>
+<td>Editorial hero</td>
+<td>A magazine-style opening: shaped image (sweep, arch, soft, oval or rectangle), optional second image and edge-fade contrast. See <strong>Editorial hero options</strong> below.</td>
+</tr>
+<tr>
+<td>Featured product</td>
+<td>One product with its media and product blocks (price, options, personalization, buy buttons, app blocks). Hidden with a note in the editor until you choose a product.</td>
+</tr>
+<tr>
+<td>Editorial feature</td>
+<td>A story or collection feature with shaped images, numbered steps and an optional product. <strong>Step number color</strong> can be gold (the default), the color scheme's button color, or its text color. Pick one that stands out clearly from the section background.</td>
+</tr>
+<tr>
+<td>Image with text</td>
+<td>Brand story. Leave the image empty for text only.</td>
+</tr>
+<tr>
+<td>Featured products</td>
+<td>A grid or editorial row, from a collection or chosen products</td>
+</tr>
+<tr>
+<td>Collection list</td>
+<td>Grid, scrolling row or text chips. Use it to shop by category, occasion or recipient.</td>
+</tr>
+<tr>
+<td>Image gallery</td>
+<td>Grid, editorial mosaic or scrolling lookbook. Each image can feature a product.</td>
+</tr>
+<tr>
+<td>Multicolumn</td>
+<td>Benefits or "how it works"</td>
+</tr>
+<tr>
+<td>Testimonials</td>
+<td><strong>Publish only genuine feedback from real customers</strong></td>
+</tr>
+<tr>
+<td>FAQ, Newsletter, Custom Liquid</td>
+<td>Standard content sections</td>
+</tr>
+<tr>
+<td>Video, Video with text, Shoppable video reels, Digital product demo</td>
+<td>See <strong>Video</strong> below</td>
+</tr>
+<tr>
+<td>Before/after slider</td>
+<td>Two images of the same size and framing. Customers drag the divider or use the arrow keys.</td>
+</tr>
+<tr>
+<td>Recently viewed</td>
+<td>See <strong>Cart and privacy</strong> below</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Every section has Top spacing and Bottom spacing.</strong> "Theme default" follows <strong>Theme settings → Layout → Space between sections</strong>.</p>
+<h2>Editorial hero options</h2>
+<p>All of these are optional. They are off until you change them.</p>
+<ul>
+<li><strong>Composition:</strong></li>
+<li><strong>Architectural</strong> (default): a shaped image that the headline can cross.</li>
+<li><strong>Columns:</strong> places the text panel, the main image and the secondary-image panel side by side on desktop. On phones, the image comes first.</li>
+<li><strong>Headline lines:</strong> each line can use the <strong>heading font</strong> or the <strong>accent font</strong>. Its <strong>style</strong> can be <strong>Solid</strong>, <strong>Outline</strong> or <strong>Chrome</strong>.</li>
+<li>Outline and chrome stay real text, so search engines and screen readers read them.</li>
+<li>Solid text is used instead when a line is set below 44px on phones, when the browser can't draw the effect, and for shoppers who ask for more contrast.</li>
+<li><strong>Line weight:</strong> each line can use the heading font's normal weight or <strong>Light</strong>, the lightest weight the font family offers.</li>
+<li><strong>Subtitle style:</strong> <strong>Heading font, italic</strong> (default) or <strong>Body font</strong>, for typefaces without an italic.</li>
+<li><strong>Secondary image panel:</strong> shows the secondary image on its own color scheme, with your captions below it. The first caption reads as a label, the second as a title, and the rest as text.</li>
+<li><strong>Decoration:</strong> registration marks at the image corners, optionally with a faint column grid. It is decorative only: screen readers skip it and it never covers buttons.</li>
+<li><strong>Product capsule:</strong> choose a product to show a small card with its image, title and price, linked to the product. It is hidden when no product is chosen.</li>
+</ul>
+<h2>Video</h2>
+<p><strong>Loading:</strong> every video stays paused until it is played or scrolled into view, so video doesn't slow the first page load. YouTube and Vimeo load only when played.</p>
+<ul>
+<li><strong>Hero:</strong> add a <strong>Mobile background video</strong> (portrait 9:16) for phones.</li>
+<li><strong>Video with text</strong> and <strong>Digital product demo:</strong></li>
+<li>a Shopify-hosted video, or a YouTube or Vimeo link, beside text;</li>
+<li>the demo section adds What's included, File formats and numbered Step blocks.</li>
+<li><strong>Shoppable video reels:</strong></li>
+<li>vertical clips, each with an optional caption and product;</li>
+<li>one reel plays at a time, with play/pause and sound buttons;</li>
+<li>autoplay is off by default and never runs for customers who prefer reduced motion.</li>
+</ul>
+<h2>Product pages</h2>
+<p><strong>Gallery:</strong>
+- <strong>Layouts:</strong> stacked, grid, editorial, alternating, arch or panorama, on the left or right.
+- <strong>On phones:</strong> swipe carousel or stacked.
+- Image zoom.
+- <strong>Keep product information in view:</strong> keeps the details panel visible as customers scroll.</p>
+<p><strong>Photos for each color:</strong>
+1. In <strong>Products → Media</strong>, order each color's photos together.
+2. Give each color variant its first photo as its <strong>variant image</strong>.
+3. Turn on <strong>Show only the selected variant's media</strong>.</p>
+<p>Photos before the first variant image are shared.</p>
+<p><strong>Blocks:</strong> title, vendor, price, variant picker (dropdown or buttons, with swatches), personalization, buy buttons, quote request, pickup availability, stock counter, trust badges, tabs, description, details, specifications, fulfillment message, size guide, value chips, what's included, comparison table, preview gallery, Custom Liquid and app blocks.</p>
+<h2>Print on demand and apparel</h2>
+<ul>
+<li><strong>Variant picker:</strong></li>
+<li>Choose <strong>Buttons</strong> and turn on color swatches.</li>
+<li>Set swatch colors or images on each option value in Shopify admin (<strong>Products → option values</strong>).</li>
+<li><strong>Size guide:</strong> from a page or text. It opens in a dialog.</li>
+<li><strong>Specifications:</strong> the Garment preset covers material, fit, weight, print method, care, made to order, ships from and sizing.</li>
+<li><strong>Fulfillment message:</strong> "Made to order" with your processing time.</li>
+<li><strong>Value chips:</strong> "Available sizes" (preset limited to the <code>apparel</code> tag).</li>
+</ul>
+<h2>Collections, search and filtering</h2>
+<ul>
+<li><strong>Filters:</strong> Shopify's native filters (availability, price, product type, vendor, variant options and metafields) appear when you set them up in the free <strong>Search &amp; Discovery</strong> app.</li>
+<li><strong>Sorting, pagination and an empty-collection message</strong> are built in.</li>
+<li><strong>Search</strong> has tabs for All, Products, Articles and Pages.</li>
+<li><strong>Predictive search</strong> suggests products, collections, articles and pages as customers type.</li>
+</ul>
+<h2>Cart and privacy</h2>
+<ul>
+<li><strong>Cart type:</strong> drawer (default) or page. The cart page works without JavaScript.</li>
+<li><strong>Cart contents:</strong> order note, discounts, subscriptions (selling plans) and accelerated checkout buttons.</li>
+<li><strong>Gift wrapping:</strong> see <a href="gift-wrapping.html">Gift wrapping</a>.</li>
+<li><strong>Recently viewed:</strong></li>
+<li>remembers product handles (no personal information) in the customer's own browser;</li>
+<li>only works when their privacy choices allow it (Shopify Customer Privacy);</li>
+<li>customers can clear it;</li>
+<li>turn it off under <strong>Theme settings → Product cards</strong>;</li>
+<li>mention it in your privacy policy if your region requires it.</li>
+</ul>
+<h2>Gift cards, pickup and recommendations</h2>
+<ul>
+<li><strong>Gift cards:</strong></li>
+<li>Customers can send a gift card by email on a chosen date, using the recipient form on gift card products. It is on by default in the Buy buttons block.</li>
+<li>The gift card page shows your logo, the balance, the code with a copy button, a QR code, an Apple Wallet button and a print option. The Apple Wallet button appears when Shopify provides a pass.</li>
+<li>Set the logo in <strong>Theme settings → Favicon → Logo</strong>.</li>
+<li><strong>Pickup availability:</strong> appears automatically when a location offers local pickup (<strong>Settings → Shipping and delivery → Local pickup</strong>).</li>
+<li><strong>Related products</strong> are automatic.</li>
+<li><strong>Complementary products</strong> ("Pairs well with") come from the free <strong>Search &amp; Discovery</strong> app.</li>
+</ul>
+<h2>Journal, pages, contact, password and 404</h2>
+<ul>
+<li><strong>Journal (blog):</strong> issue, grid and archive layouts, tag filtering, pagination, reading time and comments (when enabled for the blog).</li>
+<li><strong>Articles:</strong> editorial typography, a contents list for long articles, and a "shop the story" product shelf.</li>
+<li><strong>Contact page:</strong> use the <code>page.contact</code> template. Optional contact details and topic choices are available.</li>
+<li><strong>Password page:</strong> your logo or store name, your message, a newsletter signup and the password form.</li>
+<li><strong>404 page:</strong> a clear message with search and links onward.</li>
+</ul><div class="pager"><a href="order-emails.html">← Order emails</a><a href="faq-troubleshooting-support.html">FAQ, troubleshooting and support →</a></div></main></div>
+<footer>Distinctly Yours by Kimmies Colour Studio · <a href="support.html">Contact support</a></footer></body></html>

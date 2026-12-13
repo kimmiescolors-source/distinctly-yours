@@ -1,0 +1,198 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Personalization · Distinctly Yours theme documentation</title><style>
+:root{--ink:#2b2522;--muted:#6b625c;--paper:#faf7f2;--line:#e4ddd3;--accent:#7a5c3e}
+*{box-sizing:border-box}body{margin:0;font:16px/1.65 system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--ink);background:var(--paper)}
+a{color:var(--accent)}a:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.skip{position:absolute;left:-999px}.skip:focus{left:1rem;top:1rem;background:#fff;padding:.5rem 1rem;z-index:9}
+header{border-bottom:1px solid var(--line);padding:1.25rem 1.5rem;display:flex;gap:1rem;align-items:baseline;flex-wrap:wrap}
+header .brand{font:600 1.35rem/1 Georgia,serif;letter-spacing:.02em;text-decoration:none;color:var(--ink)}header span{color:var(--muted);font-size:.9rem}
+.wrap{display:grid;grid-template-columns:16rem minmax(0,46rem);gap:3rem;max-width:68rem;margin:0 auto;padding:2rem 1.5rem 4rem}
+nav ol{list-style:none;margin:0;padding:0;position:sticky;top:1.5rem}nav li{margin:.15rem 0}
+nav a{display:block;padding:.35rem .6rem;border-radius:6px;text-decoration:none;color:var(--ink)}nav a[aria-current=page]{background:#efe7dc;font-weight:600}
+main h1{font:500 2.2rem/1.15 Georgia,serif;margin:.2rem 0 1rem}main h2{font:600 1.3rem/1.3 Georgia,serif;margin:2.2rem 0 .6rem}main h3{margin:1.6rem 0 .4rem}
+table{border-collapse:collapse;width:100%;margin:1rem 0;font-size:.94rem;display:block;overflow-x:auto}th,td{border:1px solid var(--line);padding:.5rem .65rem;text-align:left;vertical-align:top}th{background:#f1ebe2}
+code{background:#f1ebe2;padding:.1em .35em;border-radius:4px;font-size:.9em}hr{border:0;border-top:1px solid var(--line);margin:2rem 0}
+.pager{display:flex;justify-content:space-between;gap:1rem;margin-top:3rem;border-top:1px solid var(--line);padding-top:1rem}
+footer{border-top:1px solid var(--line);padding:1.5rem;text-align:center;color:var(--muted);font-size:.9rem}
+@media (max-width:760px){.wrap{grid-template-columns:1fr;gap:1.5rem}nav ol{position:static;display:flex;flex-wrap:wrap;gap:.25rem}}
+</style></head><body>
+<a class="skip" href="#main">Skip to content</a>
+<header><a class="brand" href="index.html">Distinctly Yours</a><span>Shopify theme documentation</span></header>
+<div class="wrap"><nav aria-label="Documentation"><ol><li><a href="installation-and-setup.html">Installation and setup</a></li><li><a href="personalization.html" aria-current="page">Personalization</a></li><li><a href="digital-products-and-licensing.html">Digital products and licensing</a></li><li><a href="gift-wrapping.html">Gift wrapping</a></li><li><a href="quotes-and-estimates.html">Quotes and estimates</a></li><li><a href="order-emails.html">Order emails</a></li><li><a href="store-design-and-sections.html">Store design, sections and selling tools</a></li><li><a href="faq-troubleshooting-support.html">FAQ, troubleshooting and support</a></li></ol></nav><main id="main"><h1>2. Personalization</h1>
+<p>Distinctly Yours collects personalization with Shopify's own line item properties. No app is needed. Entries are saved with each cart item and appear:</p>
+<ul>
+<li>in the cart</li>
+<li>at checkout</li>
+<li>on the order status page</li>
+<li>on the order in Shopify admin</li>
+</ul>
+<p>To show them in emails, see <a href="order-emails.html">Order emails</a>.</p>
+<h2>Choose which products are personalized</h2>
+<p>Use either method:</p>
+<ul>
+<li><strong>By tag:</strong> tag the product <code>personalized</code>. The tag name can be changed in <strong>Theme settings → Product cards → Personalized product tag</strong>. The default product template shows personalization fields only on tagged products.</li>
+<li><strong>By template:</strong> assign the <code>personalized</code> template, or any template you've built with personalization blocks.</li>
+</ul>
+<p>Every personalization block also has <strong>Only show on products tagged</strong>, so one template can serve several kinds of product.</p>
+<h2>Add fields</h2>
+<p>On the product template, add a <strong>Personalization field</strong> block for each piece of information you need. You can add fields in three ways:</p>
+<ul>
+<li>directly in the product section</li>
+<li>inside a <strong>Personalization Studio</strong></li>
+<li>inside a <strong>Studio group</strong> within the Studio</li>
+</ul>
+<table>
+<thead>
+<tr>
+<th>Setting</th>
+<th>What it does</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Field type</td>
+<td>See the table below</td>
+</tr>
+<tr>
+<td>Presentation</td>
+<td>Single-line fields only. Choose Standard, Engraved plate (capitals) or Engraved plate (as typed). The plate styles the input like an engraved plate. Best for initials and short names.</td>
+</tr>
+<tr>
+<td>Label</td>
+<td>What customers see</td>
+</tr>
+<tr>
+<td>Name on order</td>
+<td>What you see on the order, for example "Engraving". If left blank, the label is used. Give every field a unique name. If two match, the theme renames the second one and shows a warning in the editor.</td>
+</tr>
+<tr>
+<td>Required</td>
+<td>Customers must fill it in before adding to cart</td>
+</tr>
+<tr>
+<td>Character limit</td>
+<td>Maximum length for text fields. The default is 30; use 0 for no limit. Customers see a live counter. Doesn't apply to dropdowns or checkboxes.</td>
+</tr>
+<tr>
+<td>Placeholder, Instructions</td>
+<td>Hint text and guidance under the field</td>
+</tr>
+<tr>
+<td>Only show on products tagged</td>
+<td>Limits the field to tagged products</td>
+</tr>
+</tbody>
+</table>
+<h3>Field types</h3>
+<table>
+<thead>
+<tr>
+<th>Type</th>
+<th>Customers see</th>
+<th>Extra settings</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Single line</td>
+<td>One line of text, such as a name or initials</td>
+<td>Character limit</td>
+</tr>
+<tr>
+<td>Multiple lines</td>
+<td>A message box, such as a card message</td>
+<td>Character limit</td>
+</tr>
+<tr>
+<td>Dropdown</td>
+<td>A list of choices, such as a font or foil color</td>
+<td><strong>Dropdown options</strong>: one per line</td>
+</tr>
+<tr>
+<td>Checkbox</td>
+<td>A yes/no option, such as "Add a handwritten card"</td>
+<td>Saved as <code>Yes</code> when ticked</td>
+</tr>
+<tr>
+<td>Date</td>
+<td>A date picker, such as a wedding date</td>
+<td><strong>Earliest date</strong>: 0–90 days from today</td>
+</tr>
+<tr>
+<td>Number</td>
+<td>A number field</td>
+<td><strong>Minimum</strong>, <strong>Maximum</strong>, <strong>Step</strong></td>
+</tr>
+<tr>
+<td>Color choice</td>
+<td>Color swatches</td>
+<td>One option per line as <code>Name #hex</code>, for example <code>Sage #9caf88</code></td>
+</tr>
+<tr>
+<td>Placement choice</td>
+<td>Buttons for where the personalization goes, such as Left chest or Back</td>
+<td>One option per line</td>
+</tr>
+</tbody>
+</table>
+<h3>Show a field only when needed</h3>
+<p>Under <strong>Show only when</strong>, enter another field's <strong>label</strong>. Then do one of the following:</p>
+<ul>
+<li>Leave <strong>Has this value</strong> empty: the field appears as soon as the other field has any value.</li>
+<li>Enter a value: the field appears only for that answer. For checkboxes, use <code>Yes</code>.</li>
+</ul>
+<p>The other field must come earlier on the page.</p>
+<p>Hidden fields are cleared and never sent. If a condition points to a field that doesn't exist or comes later, the condition is ignored and the field is always shown. A warning appears only in the theme editor.</p>
+<h3>Prices</h3>
+<p>Personalization never changes the price. For paid options, such as gold foil or an extra line, use product variants.</p>
+<p>Quote estimates can add surcharges in two ways:</p>
+<ul>
+<li><strong>Estimate surcharge per item:</strong> a field setting.</li>
+<li><strong>Per option:</strong> add the amount after a bar in the option list, for example <code>Gold | 10</code>.</li>
+</ul>
+<p>These only affect quote estimates (see <a href="quotes-and-estimates.html">Quotes and estimates</a>), never checkout.</p>
+<h2>The Personalization Studio</h2>
+<p>The <strong>Personalization Studio</strong> block groups your fields into a guided panel with a heading, an introduction and an optional progress indicator.</p>
+<p><strong>Density</strong> controls the layout:</p>
+<ul>
+<li><strong>Inline:</strong> fields sit with the product information.</li>
+<li><strong>Grouped:</strong> fields are arranged in titled sections. Use <strong>Studio group</strong> blocks, such as "Your mark" and "Finishing touches".</li>
+<li><strong>Guided:</strong> numbered steps with progress. Finished steps fold into a written recap.</li>
+<li><strong>Automatic</strong> (default): the theme picks a layout from what the product shows:</li>
+<li>one or two fields: inline;</li>
+<li>up to five fields: grouped;</li>
+<li>six or more fields, three or more groups, or any conditional field: guided.</li>
+</ul>
+<h2>Personalization summary</h2>
+<p>Add a <strong>Personalization summary</strong> block to let customers review their entries before adding to cart. Choose the Simple or Editorial style. You can also add a note, such as "Please check spelling; we make each piece exactly as entered."</p>
+<h2>In the cart</h2>
+<ul>
+<li>Each personalized item shows its entries under the product name. Blank optional fields are left out.</li>
+<li>The same product with different personalization makes separate cart lines.</li>
+<li><strong>Edit personalization</strong> opens the product page with the entries filled in, and the button changes to <strong>Save changes</strong>.</li>
+<li>The theme adds the edited item before removing the original. If anything fails, the original stays in the cart.</li>
+<li>If the product's template can no longer show the item's fields (for example, after a template change), the theme explains this and leaves the item unchanged.</li>
+</ul>
+<h2>Quick add, quick view and the sticky bar</h2>
+<p>These can't skip required personalization:</p>
+<ul>
+<li><strong>Quick add and quick view</strong> add simple products directly. Personalized products and products with options show a <strong>Personalize</strong> or <strong>Choose options</strong> button, which opens the product page.</li>
+<li><strong>The sticky add-to-cart bar</strong> (Buy buttons block, on by default) appears when the main button scrolls out of view. For personalized products, it takes customers back to the first field to complete instead of buying.</li>
+</ul>
+<h2>Accelerated checkout (Shop Pay, Apple Pay, Google Pay, Buy it now)</h2>
+<p>These buttons are on by default. They skip the theme's required-field check, so:</p>
+<ul>
+<li>on a product that <strong>shows a required personalization field</strong>, the theme hides them and shows a short note;</li>
+<li>products with <strong>only optional</strong> personalization keep them;</li>
+<li>the <strong>Buy buttons</strong> block setting <strong>Hide accelerated checkout when personalization is required</strong> turns this behavior off. If you turn it off, customers may be able to buy without completing required fields.</li>
+</ul>
+<h2>Translations</h2>
+<p>Field labels, options and instructions are your own content. If you sell in several languages, translate them with Shopify's <strong>Translate &amp; Adapt</strong> app or <strong>Settings → Languages</strong>. The theme's own messages are already translated into English, French, German, Italian and Spanish.</p>
+<h2>Not included</h2>
+<ul>
+<li>Customer photo or file uploads</li>
+<li>Price add-ons charged by personalization</li>
+<li>Live product previews beyond the engraved-plate presentation</li>
+</ul>
+<p>Use a personalization app for these. The product section accepts app blocks.</p><div class="pager"><a href="installation-and-setup.html">← Installation and setup</a><a href="digital-products-and-licensing.html">Digital products and licensing →</a></div></main></div>
+<footer>Distinctly Yours by Kimmies Colour Studio · <a href="support.html">Contact support</a></footer></body></html>

@@ -1,0 +1,90 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Gift wrapping · Distinctly Yours theme documentation</title><style>
+:root{--ink:#2b2522;--muted:#6b625c;--paper:#faf7f2;--line:#e4ddd3;--accent:#7a5c3e}
+*{box-sizing:border-box}body{margin:0;font:16px/1.65 system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--ink);background:var(--paper)}
+a{color:var(--accent)}a:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.skip{position:absolute;left:-999px}.skip:focus{left:1rem;top:1rem;background:#fff;padding:.5rem 1rem;z-index:9}
+header{border-bottom:1px solid var(--line);padding:1.25rem 1.5rem;display:flex;gap:1rem;align-items:baseline;flex-wrap:wrap}
+header .brand{font:600 1.35rem/1 Georgia,serif;letter-spacing:.02em;text-decoration:none;color:var(--ink)}header span{color:var(--muted);font-size:.9rem}
+.wrap{display:grid;grid-template-columns:16rem minmax(0,46rem);gap:3rem;max-width:68rem;margin:0 auto;padding:2rem 1.5rem 4rem}
+nav ol{list-style:none;margin:0;padding:0;position:sticky;top:1.5rem}nav li{margin:.15rem 0}
+nav a{display:block;padding:.35rem .6rem;border-radius:6px;text-decoration:none;color:var(--ink)}nav a[aria-current=page]{background:#efe7dc;font-weight:600}
+main h1{font:500 2.2rem/1.15 Georgia,serif;margin:.2rem 0 1rem}main h2{font:600 1.3rem/1.3 Georgia,serif;margin:2.2rem 0 .6rem}main h3{margin:1.6rem 0 .4rem}
+table{border-collapse:collapse;width:100%;margin:1rem 0;font-size:.94rem;display:block;overflow-x:auto}th,td{border:1px solid var(--line);padding:.5rem .65rem;text-align:left;vertical-align:top}th{background:#f1ebe2}
+code{background:#f1ebe2;padding:.1em .35em;border-radius:4px;font-size:.9em}hr{border:0;border-top:1px solid var(--line);margin:2rem 0}
+.pager{display:flex;justify-content:space-between;gap:1rem;margin-top:3rem;border-top:1px solid var(--line);padding-top:1rem}
+footer{border-top:1px solid var(--line);padding:1.5rem;text-align:center;color:var(--muted);font-size:.9rem}
+@media (max-width:760px){.wrap{grid-template-columns:1fr;gap:1.5rem}nav ol{position:static;display:flex;flex-wrap:wrap;gap:.25rem}}
+</style></head><body>
+<a class="skip" href="#main">Skip to content</a>
+<header><a class="brand" href="index.html">Distinctly Yours</a><span>Shopify theme documentation</span></header>
+<div class="wrap"><nav aria-label="Documentation"><ol><li><a href="installation-and-setup.html">Installation and setup</a></li><li><a href="personalization.html">Personalization</a></li><li><a href="digital-products-and-licensing.html">Digital products and licensing</a></li><li><a href="gift-wrapping.html" aria-current="page">Gift wrapping</a></li><li><a href="quotes-and-estimates.html">Quotes and estimates</a></li><li><a href="order-emails.html">Order emails</a></li><li><a href="store-design-and-sections.html">Store design, sections and selling tools</a></li><li><a href="faq-troubleshooting-support.html">FAQ, troubleshooting and support</a></li></ol></nav><main id="main"><h1>4. Gift wrapping</h1>
+<p>Distinctly Yours adds a gift-wrapping option to the cart drawer and the cart page. Gift wrapping is an ordinary product that the theme adds as its own cart line. Shopify therefore handles its price, taxes, discounts and checkout in the standard way. No app is needed.</p>
+<h2>Set it up</h2>
+<ol>
+<li><strong>Create the gift-wrap product.</strong>
+   - Name it, for example, "Gift wrapping" and set its price.
+   - If it adds no weight, turn off <strong>This is a physical product</strong>.
+   - Add a photo of your wrapping, so the cart line has an image.</li>
+<li><strong>Turn on gift wrapping in the theme editor.</strong> Go to <strong>Theme settings → Cart</strong>, then:
+   - turn on <strong>Offer gift wrapping in the cart</strong>;
+   - choose the product under <strong>Gift wrapping product</strong>;
+   - optionally add a short <strong>Gift wrapping description</strong>, for example "Wrapped in linen and tied with silk ribbon".</li>
+<li><strong>Set the product to Unlisted</strong> (below), so it doesn't appear in your collections, search or counts.</li>
+</ol>
+<h2>What customers see</h2>
+<ul>
+<li><strong>The checkbox:</strong> customers see "Add gift wrapping (price)" in the cart drawer and on the cart page.</li>
+<li>Ticking it adds the gift-wrap line. Unticking it removes the line.</li>
+<li>The gift-wrap line is always listed after the products.</li>
+<li><strong>Gift messages</strong> go in the <strong>order note</strong>. Keep <strong>Theme settings → Cart → Show order note</strong> on if you offer messages. For a message on a specific item, use a personalization field instead (see <a href="personalization.html">Personalization</a>).</li>
+<li><strong>The theme hides the gift-wrap product</strong> from its own product grids: featured products, recommendations and predictive-search product rows.</li>
+</ul>
+<h2>Recommended: set the gift-wrap product to Unlisted</h2>
+<p>Shopify works out the <strong>All products</strong> count and search-result counts on its own servers, before the theme sees the page. If the gift-wrap product is <strong>Active</strong>, Shopify counts it even though the theme doesn't show it. For example, a store with 16 visible products would show "17 products". The theme doesn't change Shopify's native counts. Instead, set up the product so that Shopify leaves it out.</p>
+<ol>
+<li><strong>Choose the product in the theme first,</strong> while it is still <strong>Active</strong>: <strong>Theme settings → Cart → Gift wrapping product</strong>. Shopify's product picker may not list Unlisted products, but a product you've already chosen keeps working after its status changes.</li>
+<li>Go to <strong>Products →</strong> your gift-wrap product.</li>
+<li>Under <strong>Status</strong>, choose <strong>Unlisted</strong>, then save.</li>
+<li>Keep the product available on the <strong>Online Store</strong> sales channel.</li>
+</ol>
+<p><strong>What Unlisted does:</strong> Shopify hides Unlisted products from:
+- collection pages, including /collections/all;
+- storefront search and predictive search;
+- product recommendations;
+- the sitemap and search engines.</p>
+<p>The product can still be reached by its direct link, so the cart option keeps working.</p>
+<h2>If Unlisted isn't available on your plan or in your region</h2>
+<table>
+<thead>
+<tr>
+<th>Goal</th>
+<th>Shopify setting</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Remove it from search and search counts</td>
+<td>Add the product metafield <code>seo.hidden</code> (namespace <code>seo</code>, key <code>hidden</code>, type integer) with the value <code>1</code></td>
+</tr>
+<tr>
+<td>Remove it from <strong>All products</strong></td>
+<td>Create a smart collection with the handle <code>all</code> and the condition "Product type is not equal to Gift wrap". Shopify then uses it for /collections/all.</td>
+</tr>
+<tr>
+<td>Remove it from other collections</td>
+<td>Don't add the product to manual collections, and exclude it from smart collection conditions (for example, by product type or tag)</td>
+</tr>
+</tbody>
+</table>
+<h2>Check your setup</h2>
+<p><strong>Timing:</strong>
+- Collection counts update straight away.
+- Shopify re-indexes storefront search and predictive search after a status change, which can take a few minutes. If the product still appears in search right after saving, wait and check again. Don't change the product or the theme to force it.</p>
+<p><strong>Checks:</strong>
+- <strong>Counts:</strong> /collections/all and the search results page show counts that match the cards you can see.
+- <strong>Predictive search:</strong> it doesn't suggest the gift-wrap product.
+- <strong>Cart:</strong> the gift-wrap checkbox still adds and removes the gift-wrap line.
+- <strong>Checkout:</strong> the gift-wrap line shows at its price.</p>
+<p><strong>Third-party apps:</strong> search or recommendation apps that don't support the Unlisted status may still show the product.</p><div class="pager"><a href="digital-products-and-licensing.html">← Digital products and licensing</a><a href="quotes-and-estimates.html">Quotes and estimates →</a></div></main></div>
+<footer>Distinctly Yours by Kimmies Colour Studio · <a href="support.html">Contact support</a></footer></body></html>

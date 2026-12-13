@@ -1,0 +1,99 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Quotes and estimates · Distinctly Yours theme documentation</title><style>
+:root{--ink:#2b2522;--muted:#6b625c;--paper:#faf7f2;--line:#e4ddd3;--accent:#7a5c3e}
+*{box-sizing:border-box}body{margin:0;font:16px/1.65 system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--ink);background:var(--paper)}
+a{color:var(--accent)}a:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.skip{position:absolute;left:-999px}.skip:focus{left:1rem;top:1rem;background:#fff;padding:.5rem 1rem;z-index:9}
+header{border-bottom:1px solid var(--line);padding:1.25rem 1.5rem;display:flex;gap:1rem;align-items:baseline;flex-wrap:wrap}
+header .brand{font:600 1.35rem/1 Georgia,serif;letter-spacing:.02em;text-decoration:none;color:var(--ink)}header span{color:var(--muted);font-size:.9rem}
+.wrap{display:grid;grid-template-columns:16rem minmax(0,46rem);gap:3rem;max-width:68rem;margin:0 auto;padding:2rem 1.5rem 4rem}
+nav ol{list-style:none;margin:0;padding:0;position:sticky;top:1.5rem}nav li{margin:.15rem 0}
+nav a{display:block;padding:.35rem .6rem;border-radius:6px;text-decoration:none;color:var(--ink)}nav a[aria-current=page]{background:#efe7dc;font-weight:600}
+main h1{font:500 2.2rem/1.15 Georgia,serif;margin:.2rem 0 1rem}main h2{font:600 1.3rem/1.3 Georgia,serif;margin:2.2rem 0 .6rem}main h3{margin:1.6rem 0 .4rem}
+table{border-collapse:collapse;width:100%;margin:1rem 0;font-size:.94rem;display:block;overflow-x:auto}th,td{border:1px solid var(--line);padding:.5rem .65rem;text-align:left;vertical-align:top}th{background:#f1ebe2}
+code{background:#f1ebe2;padding:.1em .35em;border-radius:4px;font-size:.9em}hr{border:0;border-top:1px solid var(--line);margin:2rem 0}
+.pager{display:flex;justify-content:space-between;gap:1rem;margin-top:3rem;border-top:1px solid var(--line);padding-top:1rem}
+footer{border-top:1px solid var(--line);padding:1.5rem;text-align:center;color:var(--muted);font-size:.9rem}
+@media (max-width:760px){.wrap{grid-template-columns:1fr;gap:1.5rem}nav ol{position:static;display:flex;flex-wrap:wrap;gap:.25rem}}
+</style></head><body>
+<a class="skip" href="#main">Skip to content</a>
+<header><a class="brand" href="index.html">Distinctly Yours</a><span>Shopify theme documentation</span></header>
+<div class="wrap"><nav aria-label="Documentation"><ol><li><a href="installation-and-setup.html">Installation and setup</a></li><li><a href="personalization.html">Personalization</a></li><li><a href="digital-products-and-licensing.html">Digital products and licensing</a></li><li><a href="gift-wrapping.html">Gift wrapping</a></li><li><a href="quotes-and-estimates.html" aria-current="page">Quotes and estimates</a></li><li><a href="order-emails.html">Order emails</a></li><li><a href="store-design-and-sections.html">Store design, sections and selling tools</a></li><li><a href="faq-troubleshooting-support.html">FAQ, troubleshooting and support</a></li></ol></nav><main id="main"><h1>5. Quotes and estimates</h1>
+<p>For custom, bulk or event orders, such as wedding favors, corporate gifts and commissions, customers can request a quote from the product page. Requests are sent to your store's email address through Shopify's own contact form. There is no app, no extra cost and no change to your prices, cart or checkout. You reply and agree on pricing from your own email.</p>
+<h2>Add a quote form</h2>
+<p>Choose one:</p>
+<ul>
+<li><strong>The <code>hybrid</code> product template:</strong> keeps Add to cart and adds the quote form below it. Assign it under <strong>Products → (product) → Theme template</strong>.</li>
+<li><strong>A Quote request block:</strong> add it to any product template, for example a quote-only template without buy buttons.</li>
+</ul>
+<h2>Settings</h2>
+<table>
+<thead>
+<tr>
+<th>Group</th>
+<th>Settings</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Display</td>
+<td><strong>Collapsible</strong> or <strong>Always open</strong>, open by default, heading, heading size, introduction</td>
+</tr>
+<tr>
+<td>Fields</td>
+<td><strong>Phone number:</strong> Hidden, Optional or Required. <strong>Message:</strong> label, and whether it's required. <strong>Check personalization fields before sending:</strong> on by default. <strong>Consent checkbox text:</strong> if set, customers must tick it.</td>
+</tr>
+<tr>
+<td>Quantity</td>
+<td>Show quantity, minimum, maximum (blank for none), step, quantity guidance text, quantity tiers</td>
+</tr>
+<tr>
+<td>Estimate</td>
+<td><strong>Show a live estimate</strong> (off by default), estimate note</td>
+</tr>
+<tr>
+<td>Messages and button</td>
+<td>Button label and style, confirmation message, response time message, for example "We reply within two business days"</td>
+</tr>
+<tr>
+<td>Design</td>
+<td>Plain or Card style, color scheme</td>
+</tr>
+</tbody>
+</table>
+<h2>What the request contains</h2>
+<p>The email to your store includes:</p>
+<ul>
+<li>the product and a link to it, with the selected options and quantity;</li>
+<li>any personalization the customer entered;</li>
+<li>the estimate, if shown, and any tier guidance;</li>
+<li>the customer's name, email, phone (if collected), message and consent.</li>
+</ul>
+<p>If <strong>Check personalization fields before sending</strong> is on, required personalization fields on the page must be completed first. Hidden conditional fields are skipped.</p>
+<h2>Quantity tiers</h2>
+<p>Add one tier per line in this format:</p>
+<p><code>minimum quantity | guidance | estimate adjustment %</code></p>
+<p>For example:</p>
+<pre><code>25 | Small event | 0
+50 | Bulk order | -10
+150 | Wedding or corporate | -15
+</code></pre>
+<p>The guidance appears when the quantity reaches the tier. The adjustment changes only the estimate.</p>
+<h2>Live estimates</h2>
+<p>When <strong>Show a live estimate</strong> is on, the form shows:</p>
+<p><code>product price × quantity</code>, plus personalization surcharges, adjusted by the quantity tier.</p>
+<p>The estimate updates as customers change options and quantity. It is always labelled as an estimate and is never charged.</p>
+<p><strong>Add surcharges in two places:</strong></p>
+<ul>
+<li>on a personalization field: <strong>Estimate surcharge per item</strong>;</li>
+<li>per option, after a bar: <code>Gold | 10</code>.</li>
+</ul>
+<h2>Spam protection</h2>
+<p>Shopify protects contact forms with hCaptcha. The theme works with it: customers don't usually see a challenge. If Shopify asks for one, it appears before sending.</p>
+<h2>Good practice</h2>
+<ul>
+<li><strong>Say when you'll reply,</strong> using the response time message, and reply from your store email.</li>
+<li><strong>Confirm the final price before taking payment.</strong> Create a draft order or a dedicated product in Shopify admin and send the customer an invoice.</li>
+<li><strong>Add the response time and pricing approach to your FAQ.</strong></li>
+</ul><div class="pager"><a href="gift-wrapping.html">← Gift wrapping</a><a href="order-emails.html">Order emails →</a></div></main></div>
+<footer>Distinctly Yours by Kimmies Colour Studio · <a href="support.html">Contact support</a></footer></body></html>

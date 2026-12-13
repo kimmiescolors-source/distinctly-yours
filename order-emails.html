@@ -1,0 +1,76 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Order emails · Distinctly Yours theme documentation</title><style>
+:root{--ink:#2b2522;--muted:#6b625c;--paper:#faf7f2;--line:#e4ddd3;--accent:#7a5c3e}
+*{box-sizing:border-box}body{margin:0;font:16px/1.65 system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--ink);background:var(--paper)}
+a{color:var(--accent)}a:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.skip{position:absolute;left:-999px}.skip:focus{left:1rem;top:1rem;background:#fff;padding:.5rem 1rem;z-index:9}
+header{border-bottom:1px solid var(--line);padding:1.25rem 1.5rem;display:flex;gap:1rem;align-items:baseline;flex-wrap:wrap}
+header .brand{font:600 1.35rem/1 Georgia,serif;letter-spacing:.02em;text-decoration:none;color:var(--ink)}header span{color:var(--muted);font-size:.9rem}
+.wrap{display:grid;grid-template-columns:16rem minmax(0,46rem);gap:3rem;max-width:68rem;margin:0 auto;padding:2rem 1.5rem 4rem}
+nav ol{list-style:none;margin:0;padding:0;position:sticky;top:1.5rem}nav li{margin:.15rem 0}
+nav a{display:block;padding:.35rem .6rem;border-radius:6px;text-decoration:none;color:var(--ink)}nav a[aria-current=page]{background:#efe7dc;font-weight:600}
+main h1{font:500 2.2rem/1.15 Georgia,serif;margin:.2rem 0 1rem}main h2{font:600 1.3rem/1.3 Georgia,serif;margin:2.2rem 0 .6rem}main h3{margin:1.6rem 0 .4rem}
+table{border-collapse:collapse;width:100%;margin:1rem 0;font-size:.94rem;display:block;overflow-x:auto}th,td{border:1px solid var(--line);padding:.5rem .65rem;text-align:left;vertical-align:top}th{background:#f1ebe2}
+code{background:#f1ebe2;padding:.1em .35em;border-radius:4px;font-size:.9em}hr{border:0;border-top:1px solid var(--line);margin:2rem 0}
+.pager{display:flex;justify-content:space-between;gap:1rem;margin-top:3rem;border-top:1px solid var(--line);padding-top:1rem}
+footer{border-top:1px solid var(--line);padding:1.5rem;text-align:center;color:var(--muted);font-size:.9rem}
+@media (max-width:760px){.wrap{grid-template-columns:1fr;gap:1.5rem}nav ol{position:static;display:flex;flex-wrap:wrap;gap:.25rem}}
+</style></head><body>
+<a class="skip" href="#main">Skip to content</a>
+<header><a class="brand" href="index.html">Distinctly Yours</a><span>Shopify theme documentation</span></header>
+<div class="wrap"><nav aria-label="Documentation"><ol><li><a href="installation-and-setup.html">Installation and setup</a></li><li><a href="personalization.html">Personalization</a></li><li><a href="digital-products-and-licensing.html">Digital products and licensing</a></li><li><a href="gift-wrapping.html">Gift wrapping</a></li><li><a href="quotes-and-estimates.html">Quotes and estimates</a></li><li><a href="order-emails.html" aria-current="page">Order emails</a></li><li><a href="store-design-and-sections.html">Store design, sections and selling tools</a></li><li><a href="faq-troubleshooting-support.html">FAQ, troubleshooting and support</a></li></ol></nav><main id="main"><h1>6. Order emails</h1>
+<h2>Show personalization in your order emails (one-time setup)</h2>
+<p>Distinctly Yours saves personalization as standard Shopify line item properties, so it is on every order:</p>
+<ul>
+<li>in the cart</li>
+<li>at checkout</li>
+<li>on the order status page</li>
+<li>on the order in Shopify admin</li>
+</ul>
+<p><strong>Shopify's default Order confirmation email doesn't list it.</strong></p>
+<ul>
+<li><strong>Why:</strong> the default template prints a line's properties only inside this condition, which is used for gift cards sent to a recipient:</li>
+</ul>
+<p><code>{% if line.gift_card and line.properties["__shopify_send_gift_card_to_recipient"] %}</code></p>
+<ul>
+<li><strong>What we saw:</strong> on a test order with eight personalized fields, the email showed the products but no personalization.</li>
+</ul>
+<p>This one change, which takes about two minutes, adds it:</p>
+<ol>
+<li>In Shopify admin, open <strong>Settings → Notifications → Customer notifications → Order confirmation</strong>, then click <strong>Edit code</strong>.</li>
+<li>Click inside the <strong>Email body (HTML)</strong> box. Use your browser's Find (<strong>Ctrl+F</strong> or <strong>⌘F</strong>) to search for:</li>
+</ol>
+<p><code>line.gift_card and line.properties["__shopify_send_gift_card_to_recipient"]</code></p>
+<p>The default template contains it <strong>three times</strong>, for single and split deliveries.
+3. In each place, replace that text with:</p>
+<p><code>line.properties.size &gt; 0</code></p>
+<p>Each line should then read <code>{% if line.properties.size &gt; 0 %}</code>. Change nothing else.</p>
+<p>Shopify's own code inside that condition already:
+   - skips blank values;
+   - skips private properties (names starting with an underscore);
+   - formats uploads as links;
+   - handles right-to-left languages.
+4. Click <strong>Save</strong>.
+5. <strong>Test it:</strong> place a test order for a personalized product, using Shopify's test payment gateway or a 100% discount, and check the email. <strong>Preview</strong> uses Shopify's sample order, which has no personalization, so it can't show the change.</p>
+<p><strong>What stays the same:</strong> gift cards sent to a recipient still show the recipient details.</p>
+<h2>Other notifications</h2>
+<p><strong>Other emails that list items:</strong> repeat the same search and replacement in each one, for example <strong>Order edited</strong>, <strong>Shipping confirmation</strong> and <strong>Order canceled</strong>.</p>
+<p><strong>Packing slips:</strong> check your template under <strong>Settings → Shipping and delivery → Packing slips</strong>. If it doesn't show line properties, look for its <code>line_item</code> loop and add:</p>
+<pre><code class="language-liquid">{% for property in line_item.properties %}
+  {% unless property.last == blank or property.first contains '_' %}
+    &lt;br&gt;{{ property.first }}: {{ property.last }}
+  {% endunless %}
+{% endfor %}
+</code></pre>
+<h2>If something changes</h2>
+<ul>
+<li><strong>If you click Revert to default,</strong> repeat the steps.</li>
+<li><strong>If the search text isn't found:</strong> Shopify occasionally updates its default templates. Look for the <code>{% for property in line.properties %}</code> loop and change the <code>if</code> line just above it.</li>
+</ul>
+<p><strong>Coding help:</strong> custom email coding beyond these steps isn't covered by theme support. Duplicate the template text before editing, and consider a Shopify Partner for larger changes.</p>
+<h2>Gift wrapping and gift messages</h2>
+<ul>
+<li><strong>Gift wrapping</strong> is an ordinary line item, so it already appears in every email.</li>
+<li><strong>Gift messages</strong> in the order note appear in the order confirmation email's note section and on the order in admin.</li>
+</ul><div class="pager"><a href="quotes-and-estimates.html">← Quotes and estimates</a><a href="store-design-and-sections.html">Store design, sections and selling tools →</a></div></main></div>
+<footer>Distinctly Yours by Kimmies Colour Studio · <a href="support.html">Contact support</a></footer></body></html>
