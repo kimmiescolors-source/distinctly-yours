@@ -1,5 +1,5 @@
 <!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Quotes and estimates · Distinctly Yours theme documentation</title><style>
+<title>Quote requests · Distinctly Yours theme documentation</title><style>
 :root{--ink:#2b2522;--muted:#6b625c;--paper:#faf7f2;--line:#e4ddd3;--accent:#7a5c3e}
 *{box-sizing:border-box}body{margin:0;font:16px/1.65 system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--ink);background:var(--paper)}
 a{color:var(--accent)}a:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
@@ -18,8 +18,8 @@ footer{border-top:1px solid var(--line);padding:1.5rem;text-align:center;color:v
 </style></head><body>
 <a class="skip" href="#main">Skip to content</a>
 <header><a class="brand" href="index.html">Distinctly Yours</a><span>Shopify theme documentation</span></header>
-<div class="wrap"><nav aria-label="Documentation"><ol><li><a href="installation-and-setup.html">Installation and setup</a></li><li><a href="personalization.html">Personalization</a></li><li><a href="digital-products-and-licensing.html">Digital products and licensing</a></li><li><a href="gift-wrapping.html">Gift wrapping</a></li><li><a href="quotes-and-estimates.html" aria-current="page">Quotes and estimates</a></li><li><a href="order-emails.html">Order emails</a></li><li><a href="store-design-and-sections.html">Store design, sections and selling tools</a></li><li><a href="faq-troubleshooting-support.html">FAQ, troubleshooting and support</a></li></ol></nav><main id="main"><h1>5. Quotes and estimates</h1>
-<p>For custom, bulk or event orders, such as wedding favors, corporate gifts and commissions, customers can request a quote from the product page. Requests are sent to your store's email address through Shopify's own contact form. There is no app, no extra cost and no change to your prices, cart or checkout. You reply and agree on pricing from your own email.</p>
+<div class="wrap"><nav aria-label="Documentation"><ol><li><a href="installation-and-setup.html">Installation and setup</a></li><li><a href="personalization.html">Personalization</a></li><li><a href="digital-products-and-licensing.html">Digital products and licensing</a></li><li><a href="gift-wrapping.html">Gift wrapping</a></li><li><a href="quotes-and-estimates.html" aria-current="page">Quote requests</a></li><li><a href="order-emails.html">Order emails</a></li><li><a href="store-design-and-sections.html">Store design, sections and selling tools</a></li><li><a href="faq-troubleshooting-support.html">FAQ, troubleshooting and support</a></li></ol></nav><main id="main"><h1>5. Quote requests</h1>
+<p>For custom, bulk or event orders, such as wedding favors, corporate gifts and commissions, customers can request a quote from the product page. Requests are sent to your store's email address through Shopify's own contact form. There is no app, no extra cost and no change to your prices, cart or checkout. The form doesn't calculate prices: you reply and agree on pricing from your own email.</p>
 <h2>Add a quote form</h2>
 <p>Choose one:</p>
 <ul>
@@ -48,10 +48,6 @@ footer{border-top:1px solid var(--line);padding:1.5rem;text-align:center;color:v
 <td>Show quantity, minimum, maximum (blank for none), step, quantity guidance text, quantity tiers</td>
 </tr>
 <tr>
-<td>Estimate</td>
-<td><strong>Show a live estimate</strong> (off by default), estimate note</td>
-</tr>
-<tr>
 <td>Messages and button</td>
 <td>Button label and style, confirmation message, response time message, for example "We reply within two business days"</td>
 </tr>
@@ -66,28 +62,19 @@ footer{border-top:1px solid var(--line);padding:1.5rem;text-align:center;color:v
 <ul>
 <li>the product and a link to it, with the selected options and quantity;</li>
 <li>any personalization the customer entered;</li>
-<li>the estimate, if shown, and any tier guidance;</li>
+<li>any quantity guidance that applies;</li>
 <li>the customer's name, email, phone (if collected), message and consent.</li>
 </ul>
 <p>If <strong>Check personalization fields before sending</strong> is on, required personalization fields on the page must be completed first. Hidden conditional fields are skipped.</p>
 <h2>Quantity tiers</h2>
 <p>Add one tier per line in this format:</p>
-<p><code>minimum quantity | guidance | estimate adjustment %</code></p>
+<p><code>minimum quantity | guidance</code></p>
 <p>For example:</p>
-<pre><code>25 | Small event | 0
-50 | Bulk order | -10
-150 | Wedding or corporate | -15
+<pre><code>25 | Small event: we confirm the date with your quote.
+50 | Bulk order: ask about wholesale pricing.
+150 | Wedding or corporate: we'll call to plan the details.
 </code></pre>
-<p>The guidance appears when the quantity reaches the tier. The adjustment changes only the estimate.</p>
-<h2>Live estimates</h2>
-<p>When <strong>Show a live estimate</strong> is on, the form shows:</p>
-<p><code>product price × quantity</code>, plus personalization surcharges, adjusted by the quantity tier.</p>
-<p>The estimate updates as customers change options and quantity. It is always labelled as an estimate and is never charged.</p>
-<p><strong>Add surcharges in two places:</strong></p>
-<ul>
-<li>on a personalization field: <strong>Estimate surcharge per item</strong>;</li>
-<li>per option, after a bar: <code>Gold | 10</code>.</li>
-</ul>
+<p>The guidance appears when the quantity reaches the tier and is included in the request. It's text only: the form never calculates a price.</p>
 <h2>Spam protection</h2>
 <p>Shopify protects contact forms with hCaptcha. The theme works with it: customers don't usually see a challenge. If Shopify asks for one, it appears before sending.</p>
 <h2>Good practice</h2>
